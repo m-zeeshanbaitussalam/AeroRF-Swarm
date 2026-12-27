@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aerorf-swarm"
+version = "0.3.0"
+description = "Phase-1 multistatic RF localization digital twin, physics calculator, and 3D holographic visualizer for Search-and-Rescue drone swarms."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Zeeshan" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+aerorf = "aerorf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
