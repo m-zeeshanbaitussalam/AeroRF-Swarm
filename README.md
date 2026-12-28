@@ -16,6 +16,14 @@
   Combining a <strong>Fly-and-Perch drone swarm</strong>, <strong>multistatic Wi-Fi CSI / mmWave 3D localization</strong>, <strong>Goertzel vital-sign DSP</strong>, <strong>UWB anchor self-calibration</strong>, <strong>ESP32-S3 firmware</strong>, a <strong>ROS 2 bridge</strong>, and a <strong>live SSE 3D holographic mission control viewer</strong>.
 </p>
 
+<p align="center">
+  <a href="https://m-zeeshanbaitussalam.github.io/AeroRF-Swarm/demo_hologram.html">
+    <img src="assets/demo_hologram.gif" alt="AeroRF-Swarm live 3D mission control & RF hologram demo" width="92%" />
+  </a>
+  <br />
+  <sub><a href="https://m-zeeshanbaitussalam.github.io/AeroRF-Swarm/demo_hologram.html">Launch interactive 3D mission control demo →</a></sub>
+</p>
+
 ---
 
 ## Why This Exists (The Real RF Physics)
