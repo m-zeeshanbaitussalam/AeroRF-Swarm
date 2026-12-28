@@ -103,9 +103,8 @@ AeroRF-Swarm/
 ├── ml/                      # PyTorch CSIPoseNet trainer for real paired CSI + camera/LiDAR datasets
 ├── tests/                   # 10 unit & integration tests (incl. HTTP SSE loopback & firmware checks)
 ├── assets/                  # Hero banner & architecture SVGs
-├── docs/                    # Verified benchmarks, safety/legal guide, offline 3D demo
-├── BOM.md                   # Phase-2 real hardware bill of materials
-└── GITHUB_LAUNCH.md         # Copy-paste GitHub About/Topics/Release/Social launch guide
+├── docs/                    # Verified benchmarks, safety/legal guide, offline 3D demo & Pages redirect
+└── BOM.md                   # Phase-2 real hardware bill of materials
 ```
 
 ---
